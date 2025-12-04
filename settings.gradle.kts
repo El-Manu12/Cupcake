@@ -18,6 +18,7 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "Cupcake"
+
+rootProject.name = "cupCake"
 include(":app")
  
